@@ -168,7 +168,7 @@ body{background:
 .xp-bar{height:6px;border-radius:99px;background:rgba(255,255,255,.07);margin-top:6px;overflow:hidden}
 .xp-bar i{display:block;width:68%;height:100%;border-radius:99px;background:var(--grad-lime);box-shadow:0 0 12px rgba(198,255,61,.5)}
 .qr-wrap img.qr-flam{position:absolute;left:-84px;bottom:10px;z-index:3}
-.chip-two{bottom:40px !important;left:-30px !important}
+.chip-two{top:230px !important;bottom:auto !important;left:-55px !important}
 @media (max-width:760px){.qr-wrap img.qr-flam{width:86px;left:-40px;bottom:30px}}
 .phone{position:relative}
 .app-tabs{position:absolute;left:24px;right:24px;bottom:22px;display:flex;justify-content:space-around;align-items:center;padding:9px 6px;border-radius:99px;background:rgba(15,20,32,.92);border:1px solid var(--line);z-index:3}
