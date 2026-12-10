@@ -19,8 +19,8 @@ function startFundingAnimation(){
 
   const fill = document.querySelector('.fund-fill');
   const counter = document.querySelector('.counter');
-  const amountTarget = Number(counter?.dataset.target || 120000);
-  const progressTarget = Number(fill?.dataset.progress || 60);
+  const amountTarget = Number(counter?.dataset.target || 150000);
+  const progressTarget = Number(fill?.dataset.progress || 75);
 
   const formatAmount = (value) => Math.round(value).toLocaleString('fr-FR');
 
@@ -99,9 +99,9 @@ document.querySelectorAll('.flip-card').forEach((card) => {
 // V13 — garde-fou levée ATHLUP
 window.addEventListener('load', () => {
   const txt = document.getElementById('progressText');
-  if (txt) txt.textContent = '60%';
+  if (txt) txt.textContent = '75%';
   const fill = document.querySelector('.fund-fill');
-  if (fill) fill.style.width = '60%';
+  if (fill) fill.style.width = '75%';
 });
 
 // V18 — Executive Summary PDF modal
