@@ -1,0 +1,176 @@
+/* ==========================================================
+   ATHLUP — couche « DA de l'application » (Night Stadium)
+   Fond nuit bleutée, signature Ember (orange → rose),
+   lime pour les récompenses, une couleur par pilier,
+   surfaces en verre fumé, boutons en pilule, mascotte Flam.
+   ========================================================== */
+:root{
+  --bg:#05070D;--panel:#0F1420;--panel2:#161C2B;
+  --text:#F5F7FB;--muted:#7E8799;--line:rgba(255,255,255,.10);
+  --orange:#FF6A1F;--orange2:#FF9A3D;--ember:#FF3D6E;
+  --lime:#C6FF3D;--cyan:#3DDCFF;--violet:#9D7CFF;--yellow:#FFD23F;--blue:#7B8CFF;
+  --grad-ember:linear-gradient(135deg,#FF8A1F 0%,#FF3D6E 100%);
+  --grad-lime:linear-gradient(135deg,#E4FF5C,#7FE12B);
+  --glass:rgba(255,255,255,.05);
+}
+
+/* Typo : la même que l'app (très grasse, serrée) */
+body{background:
+  radial-gradient(1200px 700px at 85% -10%,rgba(255,106,31,.10),transparent 60%),
+  radial-gradient(900px 600px at -10% 40%,rgba(157,124,255,.06),transparent 60%),
+  var(--bg);
+  font-family:Inter,"DM Sans",Arial,sans-serif}
+.brand,.app-brand,.hero h1,.manifesto h2,.experience h2,.try-card h2,.invest-copy h2,
+.final-cta h2,.marquee-track,.step h3,.phone h3,.session-card h4,.front-bottom h3,
+.believers h2,.executive h2,.unique-concept h3,.amount-head{
+  font-family:Inter,Arial,sans-serif !important}
+.hero h1{font-weight:900;letter-spacing:-4px}
+.manifesto h2,.experience h2,.try-card h2,.believers h2,.executive h2{font-weight:900 !important;letter-spacing:-2.6px !important}
+.invest-copy h2{font-weight:900 !important}
+.final-cta h2{font-weight:900;letter-spacing:-5px}
+.front-bottom h3{font-weight:800;letter-spacing:-.8px}
+.section-kicker,.eyebrow{font-weight:900 !important;letter-spacing:2.2px !important;color:var(--muted) !important}
+
+/* Signature Ember */
+.brand b,.app-brand span{background:var(--grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent}
+.accent,.ember-text,.final-cta h2 i,.invest-copy h2{
+  background:var(--grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent !important}
+.eyebrow span{background:var(--grad-ember)}
+
+/* Navigation en verre fumé */
+.nav{background:rgba(5,7,13,.72) !important;border-bottom:1px solid var(--line) !important}
+.nav-cta{background:var(--glass);border-color:var(--line)}
+.nav-cta:hover{border-color:var(--orange);color:#fff;background:rgba(255,106,31,.12)}
+
+/* Boutons en pilule comme dans l'app */
+.btn{border-radius:99px !important;font-weight:900;letter-spacing:.4px}
+.btn-primary{background:var(--grad-ember) !important;color:#fff;box-shadow:0 14px 40px rgba(255,61,110,.28)}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.btn-ghost{background:var(--glass);border-color:var(--line) !important}
+
+/* Lumières de fond */
+.orb-one{background:#FF6A1F;opacity:.20}
+.orb-two{background:#9D7CFF;opacity:.14}
+.cursor-glow{background:radial-gradient(circle,rgba(255,106,31,.10),transparent 65%)}
+
+/* Chips flottants = récompenses de l'app */
+.floating-chip{background:rgba(15,20,32,.85);border:1px solid var(--line);border-radius:99px;padding:10px 16px}
+.chip-one{color:var(--lime);border-color:rgba(198,255,61,.35);box-shadow:0 0 30px rgba(198,255,61,.12)}
+.chip-one small{color:#9AA48A}
+.chip-two{color:#FFB37A;border-color:rgba(255,106,31,.35)}
+
+/* ---------- Téléphone : écran d'accueil façon app V7 ---------- */
+.phone{background:linear-gradient(145deg,#1B2232,#05070D 55%);border-color:rgba(255,255,255,.16);box-shadow:0 50px 110px rgba(0,0,0,.7),0 0 0 5px #03040A,0 0 80px rgba(255,61,110,.12)}
+.phone:before{background:radial-gradient(circle at 75% 0%,rgba(255,106,31,.22),transparent 38%)}
+.app-v7{padding:10px 16px}
+.app-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.app-avatar{width:30px;height:30px;border-radius:50%;background:var(--grad-ember);display:grid;place-items:center;font-size:12px;font-weight:900;color:#fff}
+.app-pills{display:flex;gap:6px}
+.app-pills span{font-size:9px;font-weight:900;padding:5px 9px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.app-pills .pill-xp{color:var(--lime);border-color:rgba(198,255,61,.3)}
+.app-v7 .hello{font-size:10px;color:var(--muted);font-weight:700;margin:0 0 4px}
+.app-v7 h3{font-size:22px !important;font-weight:900;letter-spacing:-.8px;line-height:1.05;margin:0 0 16px !important}
+.daily-card{position:relative;border-radius:22px;padding:16px;background:var(--grad-ember);overflow:hidden;box-shadow:0 18px 40px rgba(255,61,110,.28)}
+.daily-flam{position:absolute;right:-14px;bottom:-12px;width:112px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
+.daily-kicker{font-size:8px;font-weight:900;letter-spacing:1.8px;color:rgba(255,255,255,.8)}
+.daily-card h4{font-size:19px;font-weight:900;letter-spacing:-.6px;margin:6px 0 4px;max-width:150px;line-height:1.05}
+.daily-card p{font-size:9px;font-weight:700;color:rgba(255,255,255,.85);margin:0}
+.daily-card button{margin-top:14px;border:0;border-radius:99px;background:#fff;color:#14101A;font-size:9px;font-weight:900;padding:9px 14px}
+.league-card{display:flex;align-items:center;gap:10px;margin-top:12px;padding:12px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.league-badge{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#FFE27A,#FF9A3D);font-size:16px}
+.league-card b{display:block;font-size:12px;font-weight:900}
+.league-card small{font-size:8px;color:var(--muted);font-weight:700}
+.league-card i{margin-left:auto;font-style:normal;color:var(--muted);font-size:12px}
+.pillar-dots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.pillar-dots span{display:flex;flex-direction:column;align-items:center;gap:4px;padding:9px 0;border-radius:14px;font-size:15px;
+  background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 35%,transparent)}
+.pillar-dots small{font-size:7px;font-weight:800;color:var(--c)}
+
+/* Bandeau défilant */
+.word-stream{border-color:var(--line) !important}
+.marquee-track{font-weight:900;letter-spacing:-.6px}
+.marquee-track i{color:var(--orange)}
+
+/* ---------- Piliers : une couleur par pilier, comme dans l'app ---------- */
+.flip-card:nth-child(1){--p:var(--violet);--pg:linear-gradient(135deg,#B49BFF,#6A4CFF)}
+.flip-card:nth-child(2){--p:var(--blue);--pg:linear-gradient(135deg,#A9B4FF,#4F5BD5)}
+.flip-card:nth-child(3){--p:var(--lime);--pg:var(--grad-lime)}
+.flip-card:nth-child(4){--p:var(--cyan);--pg:linear-gradient(135deg,#7BEBFF,#2B8CFF)}
+.flip-card:nth-child(5){--p:var(--orange);--pg:var(--grad-ember)}
+.flip-card:nth-child(6){--p:var(--yellow);--pg:linear-gradient(135deg,#FFE27A,#FF9A3D)}
+.flip-face{border-radius:24px !important;border-color:var(--line) !important}
+.flip-front{background:linear-gradient(160deg,color-mix(in srgb,var(--p) 10%,transparent),transparent 55%),var(--panel) !important}
+.flip-front:before{background:var(--p) !important}
+.flip-card:hover .flip-front:before{opacity:.25 !important}
+.pillar-icon{filter:none !important;opacity:1 !important;width:58px;height:58px;border-radius:18px;display:grid !important;place-items:center;
+  background:color-mix(in srgb,var(--p) 16%,transparent);border:1px solid color-mix(in srgb,var(--p) 40%,transparent)}
+.flip-face em{color:var(--p) !important;font-weight:900}
+.front-bottom small b{color:var(--p) !important}
+.flip-back{background:var(--pg) !important;border-color:transparent !important;color:#0A0C12}
+.back-mark{filter:none !important;opacity:.85 !important}
+
+/* Boucle d'expérience */
+.steps{border-radius:24px;overflow:hidden;border-color:var(--line) !important;background:var(--panel)}
+.step{border-color:var(--line) !important}
+.step b{color:var(--orange)}
+.step:nth-child(1) b{color:var(--violet)}
+.step:nth-child(3) b{color:var(--cyan)}
+.step:nth-child(5) b{color:var(--lime)}
+.step:nth-child(7) b{color:var(--yellow)}
+.step:hover{background:linear-gradient(180deg,rgba(255,106,31,.10),transparent) !important}
+
+/* Carte « tester l'app » + Flam */
+.try-card{border-radius:32px !important;border-color:var(--line) !important;
+  background:radial-gradient(circle at 80% 50%,rgba(255,61,110,.16),transparent 38%),var(--panel) !important}
+.qr-wrap img{border-radius:22px}
+.qr-flam{position:absolute;width:120px;left:-78px;bottom:6px;z-index:3;filter:drop-shadow(0 10px 22px rgba(0,0,0,.45));animation:float 4s ease-in-out infinite}
+
+/* Levée de fonds */
+.invest{background:linear-gradient(180deg,#0A0E18,#05070D) !important;border-color:var(--line) !important}
+.invest-bg{border-color:rgba(255,106,31,.05) !important}
+.invest-label{color:var(--orange)}
+.fund-progress{background:rgba(255,255,255,.06) !important;border-radius:99px;overflow:hidden}
+.fund-fill{background:var(--grad-ember) !important;box-shadow:0 0 30px rgba(255,61,110,.45) !important}
+
+/* CTA final avec Flam */
+.final-cta{background:radial-gradient(circle at 50% 60%,rgba(255,61,110,.14),transparent 36%) !important}
+.cta-flam{display:block;width:150px;margin:0 auto 18px;filter:drop-shadow(0 14px 30px rgba(255,61,110,.35));animation:float 4.5s ease-in-out infinite}
+
+/* Cartes génériques en verre (preuves, exécutif) */
+.athlete-proof>*,.executive-preview{border-radius:24px !important}
+.executive-preview{background:radial-gradient(circle at 80% 0%,rgba(255,106,31,.18),transparent 45%),var(--panel) !important}
+
+@media (max-width:760px){
+  .qr-flam{width:86px;left:-30px;bottom:30px}
+  .cta-flam{width:120px}
+  .hero h1{letter-spacing:-2.5px}
+}
+
+/* --- Ajustements --- */
+.micro-proof strong{font-family:Inter,Arial,sans-serif !important;font-weight:900;letter-spacing:-1.5px}
+.micro-proof div:nth-child(3) strong{background:var(--grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent}
+.word-stream{background:var(--grad-ember) !important;color:#fff !important}
+.marquee-group span{font-family:Inter,Arial,sans-serif !important;font-weight:900 !important;letter-spacing:-.4px}
+.marquee-group i{color:#FFE27A}
+.qr-wrap img.qr-flam{width:120px;height:auto;background:none;padding:0;border-radius:0;box-shadow:none}
+.invest-copy h2{line-height:.86 !important;letter-spacing:-5px !important}
+.invest-copy small{-webkit-text-fill-color:#F5F7FB;color:#F5F7FB}
+.invest-copy sup{-webkit-text-fill-color:initial}
+.athlete-proof>div{background:var(--panel) !important;border-color:var(--line) !important}
+.athlete-proof strong{font-family:Inter,Arial,sans-serif !important;font-weight:900;
+  background:var(--grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent !important}
+.preview-copy strong{font-family:Inter,Arial,sans-serif !important;font-weight:900}
+.preview-copy strong em{background:var(--grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent}
+.preview-number{font-family:Inter,Arial,sans-serif !important;font-weight:900}
+.unique-concept strong{background:var(--grad-ember);-webkit-background-clip:text;background-clip:text;color:transparent}
+.today-row{display:flex;justify-content:space-between;margin-top:14px;font-size:9px;font-weight:800;color:var(--muted)}
+.today-row b{color:var(--lime)}
+.xp-bar{height:6px;border-radius:99px;background:rgba(255,255,255,.07);margin-top:6px;overflow:hidden}
+.xp-bar i{display:block;width:68%;height:100%;border-radius:99px;background:var(--grad-lime);box-shadow:0 0 12px rgba(198,255,61,.5)}
+.qr-wrap img.qr-flam{position:absolute;left:-84px;bottom:10px;z-index:3}
+.chip-two{bottom:40px !important;left:-30px !important}
+@media (max-width:760px){.qr-wrap img.qr-flam{width:86px;left:-40px;bottom:30px}}
+.phone{position:relative}
+.app-tabs{position:absolute;left:24px;right:24px;bottom:22px;display:flex;justify-content:space-around;align-items:center;padding:9px 6px;border-radius:99px;background:rgba(15,20,32,.92);border:1px solid var(--line);z-index:3}
+.app-tabs span{font-size:15px;opacity:.55}
+.app-tabs b{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--grad-ember);font-size:17px;margin-top:-18px;box-shadow:0 8px 20px rgba(255,61,110,.45)}

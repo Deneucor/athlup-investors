@@ -3,20 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#05070D">
   <title>ATHLUP — L'entraînement invisible</title>
   <meta name="description" content="ATHLUP transforme la discipline quotidienne en progression mesurable, gamifiée et récompensée.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Manrope:wght@500;600;700;800&family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./da-app.css">
 </head>
 <body>
   <div class="noise"></div>
   <div class="cursor-glow" id="cursorGlow"></div>
 
   <header class="nav">
-    <a class="brand" href="documents/ATHLUP-lettre-intention-investissement.pdf" download aria-label="ATHLUP">
+    <a class="brand" href="#top" aria-label="ATHLUP">
       <span>ATHL</span><b>UP</b>
     </a>
     <nav class="nav-links">
@@ -55,27 +56,35 @@
         <div class="floating-chip chip-two">🔥 4 jours <small>de discipline</small></div>
         <div class="phone">
           <div class="phone-top"><span>9:41</span><i></i><span>●●●</span></div>
-          <div class="phone-content">
-            <div class="app-brand">ATHL<span>UP</span></div>
-            <p class="hello">Bonjour Corentin 👋</p>
-            <h3>Prêt à progresser<br>aujourd'hui ?</h3>
-            <div class="session-label">PROCHAINE SESSION</div>
-            <div class="session-card">
-              <div class="session-icon">🧠</div>
-              <div>
-                <h4>Active ton cerveau<br>avant le match.</h4>
-                <p>Préparation mentale · 8 min</p>
-              </div>
-              <div class="audio-bars"><i></i><i></i><i></i><i></i><i></i></div>
-              <button>▶ &nbsp; COMMENCER L'ENTRAÎNEMENT</button>
+          <div class="phone-content app-v7">
+            <div class="app-top">
+              <div class="app-avatar">C</div>
+              <div class="app-pills"><span class="pill-fire">🔥 4</span><span class="pill-xp">1 240 XP</span></div>
             </div>
-            <div class="today">
-              <span>Aujourd'hui</span>
-              <b>68%</b>
+            <p class="hello">Salut Corentin 👋</p>
+            <h3>Prêt à <span class="ember-text">progresser</span> aujourd'hui ?</h3>
+            <div class="daily-card">
+              <img src="./img/flam-coach.webp" alt="" class="daily-flam">
+              <span class="daily-kicker">EXERCICE DU JOUR</span>
+              <h4>Gainage dynamique</h4>
+              <p>3 séries · 6 min · +30 XP</p>
+              <button>▶ &nbsp;C'EST PARTI</button>
             </div>
-            <div class="mini-progress"><i></i></div>
-            <div class="stats-row"><span>7 284<small>pas</small></span><span>7h42<small>sommeil</small></span><span>1.8L<small>hydratation</small></span></div>
+            <div class="league-card">
+              <span class="league-badge">🥇</span>
+              <div><b>Ligue Or</b><small>3e · promotion dans 2 j</small></div>
+              <i>↗</i>
+            </div>
+            <div class="pillar-dots">
+              <span style="--c:#9D7CFF">🧠<small>Mental</small></span>
+              <span style="--c:#FF6A1F">⚡<small>Physique</small></span>
+              <span style="--c:#C6FF3D">🥗<small>Nutrition</small></span>
+              <span style="--c:#3DDCFF">😴<small>Récup</small></span>
+            </div>
+            <div class="today-row"><span>Objectif du jour</span><b>68 %</b></div>
+            <div class="xp-bar"><i></i></div>
           </div>
+          <nav class="app-tabs"><span>🗺️</span><span>🎬</span><b>🔥</b><span>🧠</span><span>🛡️</span></nav>
         </div>
       </div>
 
@@ -249,6 +258,7 @@
           <div class="qr-glow"></div>
           <img src="./qr-athlup-app.png" alt="QR code vers l'application ATHLUP">
           <span>SCAN TO EXPERIENCE</span>
+          <img class="qr-flam" src="./img/flam-wave.webp" alt="Flam, la mascotte ATHLUP">
         </div>
       </div>
     </section>
@@ -337,6 +347,7 @@
 
     <section class="final-cta">
       <div class="reveal">
+        <img class="cta-flam" src="./img/flam-trophy.webp" alt="Flam, la mascotte ATHLUP">
         <span>ATHLUP</span>
         <h2>LA DISCIPLINE<br><i>DEVIENT VISIBLE.</i></h2>
         <a class="btn btn-primary magnetic" href="https://athlup-demo.vercel.app/" target="_blank" rel="noopener">Entrer dans ATHLUP <span>↗</span></a>
